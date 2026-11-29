@@ -1,0 +1,130 @@
+{
+  "store": {
+    "store_id": "2c8af1ee-a2ae-4ea1-94b2-e0741b769c2d",
+    "store_name": "A Nossa Drogaria",
+    "city": "Duque de Caxias",
+    "state": "RJ",
+    "channel": "e-commerce"
+  },
+  "summary": {
+    "product_count": 5228,
+    "increase_count": 994,
+    "decrease_count": 742,
+    "comfortable_count": 3492,
+    "avg_abs_price_diff_pct": 14.02
+  },
+  "data": [
+    {
+      "ean": "7896637032551",
+      "product_name": "LOGNIS APSEN 60 COMPRIMIDOS",
+      "brand": "APSEN",
+      "category": "VITAMINAS E SUPLEMENTOS",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1018485/743178---Lognis-Apsen-60-Comprimidos-1.jpg?v=638403193838430000",
+      "price": 283.99,
+      "price_diff": 141.09,
+      "price_diff_pct": 98.73,
+      "price_rank": 25,
+      "opportunity_type": "decrease",
+      "market": {
+        "store_count": 24,
+        "min_price": 119.9,
+        "max_price": 259.59,
+        "avg_price": 151.12,
+        "median_price": 142.9
+      }
+    },
+    {
+      "ean": "7896637032506",
+      "product_name": "ENIAGOR 50MG/ML SOLUCAO CAPILAR 50ML + VALVULA SPRAY",
+      "brand": "ENIAGOR",
+      "category": "SAUDE DO HOMEM",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://paguemenos.vteximg.com.br/arquivos/ids/1095652/Tarja-Vermelha-8.jpg?v=639052899750800000",
+      "price": 54.79,
+      "price_diff": 26.89,
+      "price_diff_pct": 96.38,
+      "price_rank": 19,
+      "opportunity_type": "decrease",
+      "market": {
+        "store_count": 19,
+        "min_price": 27.89,
+        "max_price": 73.73,
+        "avg_price": 34.22,
+        "median_price": 27.9
+      }
+    },
+    {
+      "ean": "7894916513005",
+      "product_name": "PATZ HEMITARTARATO DE ZOLPIDEM 10MG/ML 20ML SOLUCAO GOTAS",
+      "brand": "PATZ",
+      "category": "SISTEMA NERVOSO",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1029415/845841---Patz-Gts-10mg-ml-SEM-20ml-Solucao-Gotas_0000_Tarja-Preta---Sao-Paulo--Gotas-.jpg?v=638417264838230000",
+      "price": 4.99,
+      "price_diff": -130.6,
+      "price_diff_pct": -96.32,
+      "price_rank": 1,
+      "opportunity_type": "increase",
+      "market": {
+        "store_count": 5,
+        "min_price": 122.99,
+        "max_price": 160.9,
+        "avg_price": 143.17,
+        "median_price": 135.59
+      }
+    },
+    {
+      "ean": "7896094931473",
+      "product_name": "HEPATOPROTETOR EPOCLER 100MG CAIXA 30 COMPRIMIDOS REVESTIDOS",
+      "brand": "EPOCLER",
+      "category": "ESTOMAGO FIGADO E INTESTINO",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1298621/893013---epocler-100mg-caixa-30-comprimidos-revestidos-dsp.jpg?v=638914031247830000",
+      "price": 14.99,
+      "price_diff": 7.24,
+      "price_diff_pct": 93.42,
+      "price_rank": 16,
+      "opportunity_type": "decrease",
+      "market": {
+        "store_count": 17,
+        "min_price": 4.64,
+        "max_price": 15.31,
+        "avg_price": 9.3,
+        "median_price": 7.75
+      }
+    },
+    {
+      "ean": "7500435150255",
+      "product_name": "CREME DENTAL EXTRA BRANCO ORAL-B PAGUE 10 E LEVE 12 UNIDADES COM 70G",
+      "brand": "ORAL B",
+      "category": "HIGIENE BUCAL",
+      "department": "HIGIENE E BELEZA",
+      "image_url": "https://novafarmais.vteximg.com.br/arquivos/ids/510941/7500435150255-1712093637736___951d3e6d5b174f86971ea735f3deda40.jpg?v=638865893151900000",
+      "price": 3.49,
+      "price_diff": -31.43,
+      "price_diff_pct": -90.01,
+      "price_rank": 1,
+      "opportunity_type": "increase",
+      "market": {
+        "store_count": 6,
+        "min_price": 9.99,
+        "max_price": 53.58,
+        "avg_price": 34.2,
+        "median_price": 34.92
+      }
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 5228,
+    "pages": 1046
+  },
+  "usage": {
+    "query_cost": 2,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

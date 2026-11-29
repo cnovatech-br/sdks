@@ -1,0 +1,113 @@
+{
+  "data": [
+    {
+      "brand": "ALCON",
+      "product_count": 741,
+      "department_count": 2,
+      "category_count": 5,
+      "departments": [
+        "MEDICAMENTOS",
+        "PET"
+      ],
+      "categories": [
+        "ALIMENTACAO PET",
+        "HIGIENE PET",
+        "MEDICAMENTO PET",
+        "PARA OS OLHOS",
+        "PET"
+      ]
+    },
+    {
+      "brand": "MILIGRAMA",
+      "product_count": 701,
+      "department_count": 7,
+      "category_count": 31,
+      "departments": [
+        "CONVENIENCIA",
+        "DERMOCOSMETICOS",
+        "HIGIENE E BELEZA",
+        "MEDICAMENTOS",
+        "PET"
+      ],
+      "categories": [
+        "ALIMENTACAO ESPECIAL",
+        "ALIMENTACAO PET",
+        "ANTIEMETICOS-DIGESTIVOS",
+        "ANTI-INFLAMATORIOS",
+        "BANHO"
+      ]
+    },
+    {
+      "brand": "UNICPHARMA",
+      "product_count": 634,
+      "department_count": 7,
+      "category_count": 42,
+      "departments": [
+        "CONVENIENCIA",
+        "DERMOCOSMETICOS",
+        "HIGIENE E BELEZA",
+        "MAMAE E BEBE",
+        "MEDICAMENTOS"
+      ],
+      "categories": [
+        "ALIMENTACAO ESPECIAL",
+        "ALIMENTACAO INFANTIL",
+        "ANTI-INFLAMATORIOS",
+        "BANHO",
+        "BARBA"
+      ]
+    },
+    {
+      "brand": "SIGVARIS",
+      "product_count": 603,
+      "department_count": 5,
+      "category_count": 13,
+      "departments": [
+        "CONVENIENCIA",
+        "HIGIENE E BELEZA",
+        "MAMAE E BEBE",
+        "MEDICAMENTOS",
+        "SAUDE E BEM ESTAR"
+      ],
+      "categories": [
+        "APARELHOS PARA SAUDE",
+        "CARDIOLOGICOS",
+        "CIRURGICOS",
+        "CUIDADOS COM A CIRCULACAO",
+        "MAMAE E BEBE"
+      ]
+    },
+    {
+      "brand": "DAUF",
+      "product_count": 597,
+      "department_count": 7,
+      "category_count": 36,
+      "departments": [
+        "CONVENIENCIA",
+        "DERMOCOSMETICOS",
+        "HIGIENE E BELEZA",
+        "MAMAE E BEBE",
+        "MEDICAMENTOS"
+      ],
+      "categories": [
+        "ABSORVENTE FEMININO",
+        "ACESSORIOS",
+        "ALIMENTOS",
+        "APARELHOS PARA SAUDE",
+        "BANHO"
+      ]
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 7371,
+    "pages": 1475
+  },
+  "usage": {
+    "query_cost": 1,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

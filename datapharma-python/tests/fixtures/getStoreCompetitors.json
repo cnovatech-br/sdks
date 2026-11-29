@@ -1,0 +1,52 @@
+{
+  "store": {
+    "store_id": "2c8af1ee-a2ae-4ea1-94b2-e0741b769c2d",
+    "store_name": "A Nossa Drogaria",
+    "city": "Duque de Caxias",
+    "state": "RJ",
+    "channel": "e-commerce"
+  },
+  "summary": {
+    "product_count": 6795
+  },
+  "data": [
+    {
+      "store_id": "d46422fc-de51-43b8-9449-04c27bb40203",
+      "store_name": "Araujo",
+      "city": "Belo Horizonte",
+      "state": "MG",
+      "channel": "e-commerce",
+      "product_count": 22347,
+      "common_product_count": 5086,
+      "overlap_pct": 74.85,
+      "avg_price": 279.54,
+      "median_price": 38.79,
+      "min_price": 0.09,
+      "max_price": 110547.48
+    },
+    {
+      "store_id": "5ccdf811-a68e-42cb-b55d-49109647b556",
+      "store_name": "Extrafarma",
+      "city": "Fortaleza",
+      "state": "CE",
+      "channel": "e-commerce",
+      "product_count": 30680,
+      "common_product_count": 4927,
+      "overlap_pct": 72.51,
+      "avg_price": 248.67,
+      "median_price": 55.99,
+      "min_price": 0.01,
+      "max_price": 95814.65
+    }
+  ],
+  "meta": {
+    "limit": 2,
+    "total": 2
+  },
+  "usage": {
+    "query_cost": 2,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

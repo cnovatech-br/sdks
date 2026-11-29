@@ -1,0 +1,187 @@
+{
+  "store": {
+    "store_id": "2c8af1ee-a2ae-4ea1-94b2-e0741b769c2d",
+    "store_name": "A Nossa Drogaria",
+    "city": "Duque de Caxias",
+    "state": "RJ",
+    "channel": "e-commerce"
+  },
+  "period_days": 30,
+  "summary": {
+    "sold_product_count": 5829,
+    "stockout_count": 138,
+    "stockout_pct": 2.4,
+    "recovered_count": 80
+  },
+  "by_category": [
+    {
+      "category": "CABELO",
+      "product_count": 771,
+      "stockout_count": 22,
+      "stockout_pct": 2.9
+    },
+    {
+      "category": "NEUROLOGICOS",
+      "product_count": 239,
+      "stockout_count": 13,
+      "stockout_pct": 5.4
+    },
+    {
+      "category": "ROSTO",
+      "product_count": 218,
+      "stockout_count": 8,
+      "stockout_pct": 3.7
+    },
+    {
+      "category": "CHUPETAS MAMADEIRAS E ACESSORIOS INFANTIS",
+      "product_count": 50,
+      "stockout_count": 7,
+      "stockout_pct": 14.0
+    },
+    {
+      "category": "DOR E FEBRE",
+      "product_count": 190,
+      "stockout_count": 7,
+      "stockout_pct": 3.7
+    }
+  ],
+  "data": [
+    {
+      "ean": "7506339305159",
+      "product_name": "TESTE DE OVULACAO DIGITAL CLEARBLUE 10 UNIDADES",
+      "brand": "CLEARBLUE",
+      "category": "APARELHOS PARA SAUDE",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1848505/576263---teste-de-ovulacao-clearblue-digital-10-testes-1.jpg?v=639107389289500000",
+      "available": false,
+      "unavailable_since_date": "2026-11-23",
+      "unavailable_day_count": 6,
+      "last_available_date": "2026-11-18",
+      "last_collected_date": "2026-11-23",
+      "periods": [
+        {
+          "start_date": "2026-11-23",
+          "end_date": null,
+          "day_count": 6
+        }
+      ],
+      "market": {
+        "store_count": 28,
+        "stockout_store_count": 1,
+        "stockout_store_pct": 3.6
+      }
+    },
+    {
+      "ean": "7896181922377",
+      "product_name": "ANTITUSSIGENO DROPROPIZINA 3,0MG/ML GENERICO BIOSINTETICA 120ML XAROPE",
+      "brand": "DROPROPIZINA",
+      "category": "TOSSE",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1642073/561150---Dropropizina-Ache-Biosintetica-Generico-3-0mg-ml-Xarope-120ml-1.jpg?v=639062669921130000",
+      "available": false,
+      "unavailable_since_date": "2026-11-18",
+      "unavailable_day_count": 11,
+      "last_available_date": "2026-11-10",
+      "last_collected_date": "2026-11-23",
+      "periods": [
+        {
+          "start_date": "2026-11-18",
+          "end_date": null,
+          "day_count": 11
+        }
+      ],
+      "market": {
+        "store_count": 28,
+        "stockout_store_count": 1,
+        "stockout_store_pct": 3.6
+      }
+    },
+    {
+      "ean": "7500435122627",
+      "product_name": "CARGA APARELHO DE BARBEAR GILLETTE MACH3 SENSITIVE 4 UNIDADES",
+      "brand": "GILLETTE",
+      "category": "SAUDE DO HOMEM",
+      "department": "HIGIENE E BELEZA",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1874301/658880---refil-para-aparelho-de-barbear-gillette-mach-3-sensitive-4-unidades-1.jpg?v=639123164286830000",
+      "available": false,
+      "unavailable_since_date": "2026-11-23",
+      "unavailable_day_count": 6,
+      "last_available_date": "2026-11-18",
+      "last_collected_date": "2026-11-23",
+      "periods": [
+        {
+          "start_date": "2026-11-23",
+          "end_date": null,
+          "day_count": 6
+        }
+      ],
+      "market": {
+        "store_count": 27,
+        "stockout_store_count": 1,
+        "stockout_store_pct": 3.7
+      }
+    },
+    {
+      "ean": "7702018072217",
+      "product_name": "APARELHO DE DEPILAR GILLETTE VENUS EXTRA SUAVE SENSITIVE 2 UNIDADES",
+      "brand": "GILLETTE",
+      "category": "PARA A MULHER",
+      "department": "HIGIENE E BELEZA",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1874232/385948---aparelho-de-depilar-gillette-venus-sensitive-2-unidades-1.jpg?v=639123154475900000",
+      "available": true,
+      "unavailable_since_date": null,
+      "unavailable_day_count": 8,
+      "last_available_date": "2026-11-23",
+      "last_collected_date": "2026-11-23",
+      "periods": [
+        {
+          "start_date": "2026-11-10",
+          "end_date": "2026-11-18",
+          "day_count": 8
+        }
+      ],
+      "market": {
+        "store_count": 27,
+        "stockout_store_count": 0,
+        "stockout_store_pct": 0.0
+      }
+    },
+    {
+      "ean": "7798339190433",
+      "product_name": "CREME DEPILATORIO PEITO E CORPO NORMAL VEET FOR MEN 200ML",
+      "brand": "VEET",
+      "category": "DEPILACAO",
+      "department": "HIGIENE E BELEZA",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1130463/Creme-Depilatorio-Veet-Men-Pele-Normal-200ml\t812676_0002_653284e5bbdb620bdf620bd3_1.png?v=638566528112000000",
+      "available": false,
+      "unavailable_since_date": "2026-11-23",
+      "unavailable_day_count": 6,
+      "last_available_date": "2026-11-18",
+      "last_collected_date": "2026-11-23",
+      "periods": [
+        {
+          "start_date": "2026-11-23",
+          "end_date": null,
+          "day_count": 6
+        }
+      ],
+      "market": {
+        "store_count": 27,
+        "stockout_store_count": 1,
+        "stockout_store_pct": 3.7
+      }
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 218,
+    "pages": 44
+  },
+  "usage": {
+    "query_cost": 2,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

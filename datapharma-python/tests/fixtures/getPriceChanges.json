@@ -1,0 +1,99 @@
+{
+  "period_days": 30,
+  "summary": {
+    "product_count": 61,
+    "price_change_count": 437,
+    "median_repriced_store_pct": 28.6,
+    "median_price_variation_pct": 7.3,
+    "last_collected_at": "2026-11-26T16:10:15-03:00"
+  },
+  "data": [
+    {
+      "ean": "7891058002336",
+      "product_name": "SUPLEMENTO ALIMENTAR OS-CAL D CALCIO 500MG + VITAMINA D 400UI 60 COMPRIMIDOS",
+      "brand": "SANOFI",
+      "category": "VITAMINAS E SUPLEMENTOS",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1803313/330787---calcio-com-vitamina-D-Os-cal-D-500mg--400-UI-60-comprimidos.jpg?v=639096385003300000",
+      "store_count": 25,
+      "repriced_store_count": 19,
+      "repriced_store_pct": 76.0,
+      "price_change_count": 26,
+      "price_increase_store_count": 9,
+      "price_decrease_store_count": 8,
+      "price_variation_pct": 12.3
+    },
+    {
+      "ean": "7891058002343",
+      "product_name": "SUPLEMENTO ALIMENTAR OS-CAL CALCIO 500MG 60 COMPRIMIDOS REVESTIDOS",
+      "brand": "SANOFI",
+      "category": "VITAMINAS E SUPLEMENTOS",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1803327/54070---calcio-os-cal-500mg-60-comprimidos.jpg?v=639096388561600000",
+      "store_count": 26,
+      "repriced_store_count": 19,
+      "repriced_store_pct": 73.1,
+      "price_change_count": 24,
+      "price_increase_store_count": 9,
+      "price_decrease_store_count": 10,
+      "price_variation_pct": 25.6
+    },
+    {
+      "ean": "7891058000103",
+      "product_name": "ANALGESICO DORFLEX UNO 1G 20 COMPRIMIDOS",
+      "brand": "SANOFI",
+      "category": "DOR E FEBRE",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1241122/715123-Analgesico-Dorflex-Uno-1g-Enxaqueca-20-Comprimidos.jpg.jpg?v=638857841178730000",
+      "store_count": 29,
+      "repriced_store_count": 19,
+      "repriced_store_pct": 65.5,
+      "price_change_count": 25,
+      "price_increase_store_count": 8,
+      "price_decrease_store_count": 10,
+      "price_variation_pct": 21.8
+    },
+    {
+      "ean": "7891058022730",
+      "product_name": "SUPLEMENTO ALIMENTAR OS-CAL D CALCIO 500MG + VITAMINA D 1000UI 60 COMPRIMIDOS",
+      "brand": "SANOFI",
+      "category": "VITAMINAS E SUPLEMENTOS",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1803320/692328---calcio-com-vitamina-d-os-cal-d-500mg--1000ui-60-comprimidos.jpg?v=639096386800630000",
+      "store_count": 28,
+      "repriced_store_count": 18,
+      "repriced_store_pct": 64.3,
+      "price_change_count": 25,
+      "price_increase_store_count": 6,
+      "price_decrease_store_count": 9,
+      "price_variation_pct": 24.6
+    },
+    {
+      "ean": "7891058017392",
+      "product_name": "DORFLEX PARA DORES MUSCULARES COM 10 COMPRIMIDOS",
+      "brand": "SANOFI",
+      "category": "DOR E FEBRE",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://www.drogarianovaesperanca.com.br/imagens/222x222/dorflex-com-10-comprimidos-d427d2d625.jpg",
+      "store_count": 11,
+      "repriced_store_count": 7,
+      "repriced_store_pct": 63.6,
+      "price_change_count": 9,
+      "price_increase_store_count": 5,
+      "price_decrease_store_count": 2,
+      "price_variation_pct": 7.7
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 61,
+    "pages": 13
+  },
+  "usage": {
+    "query_cost": 1,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

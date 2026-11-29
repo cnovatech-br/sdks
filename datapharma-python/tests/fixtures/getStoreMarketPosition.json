@@ -1,0 +1,138 @@
+{
+  "store": {
+    "store_id": "2c8af1ee-a2ae-4ea1-94b2-e0741b769c2d",
+    "store_name": "A Nossa Drogaria",
+    "city": "Duque de Caxias",
+    "state": "RJ",
+    "channel": "e-commerce"
+  },
+  "summary": {
+    "product_count": 6795,
+    "comparable_count": 5616,
+    "unavailable_count": 1104
+  },
+  "data": [
+    {
+      "ean": "7908007901203",
+      "product_name": "25 TIRAS DE GLICOSE INDIVIDUAIS ON CALL PLUS II",
+      "brand": "ON CALL",
+      "department": "SAUDE E BEM ESTAR",
+      "category": "APARELHOS PARA SAUDE",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1784322/25-Tiras-de-Glicose-Individuais-On-Call-Plus-II.jpg?v=639093720425200000",
+      "price": 53.99,
+      "list_price": 80.09,
+      "available": true,
+      "price_position": "above",
+      "price_diff_pct": 8.2,
+      "market": {
+        "store_count": 13,
+        "min_price": 33.89,
+        "max_price": 57.49,
+        "avg_price": 49.0,
+        "median_price": 49.9,
+        "mode_price": 49.9,
+        "availability_pct": 84.6
+      }
+    },
+    {
+      "ean": "7897595900029",
+      "product_name": "AAS INFANTIL 100MG COM 30 COMPRIMIDOS",
+      "brand": "SANOFI",
+      "department": "MEDICAMENTOS",
+      "category": "CARDIOLOGICOS",
+      "image_url": "https://www.drogarianovaesperanca.com.br/imagens/222x222/aas-infantil-100mg-com-30-comprimidos-b0dfaa47e3.jpg",
+      "price": 26.99,
+      "list_price": 29.95,
+      "available": true,
+      "price_position": "aligned",
+      "price_diff_pct": 4.55,
+      "market": {
+        "store_count": 8,
+        "min_price": 22.37,
+        "max_price": 26.81,
+        "avg_price": 25.44,
+        "median_price": 25.82,
+        "mode_price": 25.82,
+        "availability_pct": 75.0
+      }
+    },
+    {
+      "ean": "7896241225523",
+      "product_name": "ABLOK 50MG 30 COMPRIMIDOS",
+      "brand": "ABLOK",
+      "department": "MEDICAMENTOS",
+      "category": "CARDIOLOGICOS",
+      "image_url": "https://paguemenos.vteximg.com.br/arquivos/ids/1095999/Tarja Vermelha 8.jpg?v=638978796387230000",
+      "price": 37.69,
+      "list_price": 43.0,
+      "available": true,
+      "price_position": "above",
+      "price_diff_pct": 7.78,
+      "market": {
+        "store_count": 25,
+        "min_price": 31.02,
+        "max_price": 39.29,
+        "avg_price": 35.01,
+        "median_price": 34.97,
+        "mode_price": 34.61,
+        "availability_pct": 92.0
+      }
+    },
+    {
+      "ean": "7896112411529",
+      "product_name": "ABLOK PLUS 25MG + 12,5MG 60 COMPRIMIDOS",
+      "brand": "ABLOK",
+      "department": "MEDICAMENTOS",
+      "category": "CARDIOLOGICOS",
+      "image_url": "https://paguemenos.vteximg.com.br/arquivos/ids/1098693/Tarja Vermelha 8.jpg?v=638983945262400000",
+      "price": 49.99,
+      "list_price": 56.25,
+      "available": true,
+      "price_position": "much_above",
+      "price_diff_pct": 11.49,
+      "market": {
+        "store_count": 21,
+        "min_price": 40.64,
+        "max_price": 53.5,
+        "avg_price": 45.61,
+        "median_price": 44.84,
+        "mode_price": 44.61,
+        "availability_pct": 95.2
+      }
+    },
+    {
+      "ean": "7896241225257",
+      "product_name": "ABLOK PLUS ATENOLOL 25MG + CLORTALIDONA 12,5MG 30 COMPRIMIDOS",
+      "brand": "ABLOK",
+      "department": "MEDICAMENTOS",
+      "category": "PRESSAO ALTA",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/956439/de-referencia-tarja-vermelha-em-comprimido-sao-paulo.jpg?v=638298011248930000",
+      "price": 23.99,
+      "list_price": 28.1,
+      "available": true,
+      "price_position": "aligned",
+      "price_diff_pct": 4.44,
+      "market": {
+        "store_count": 18,
+        "min_price": 20.27,
+        "max_price": 25.99,
+        "avg_price": 23.01,
+        "median_price": 22.97,
+        "mode_price": 22.59,
+        "availability_pct": 100.0
+      }
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 6795,
+    "pages": 1359
+  },
+  "usage": {
+    "query_cost": 2,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

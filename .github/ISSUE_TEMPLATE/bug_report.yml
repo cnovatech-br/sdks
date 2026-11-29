@@ -10,9 +10,9 @@ body:
   - type: input
     id: sdk-version
     attributes:
-      label: SDK version
-      description: "`python -c \"import cnovatech.datamarket as m; print(m.__version__)\"`"
-      placeholder: 0.1.0
+      label: SDK and version
+      description: "`pip show cnovatech-datamarket cnovatech-datapharma`, or `python -c \"import cnovatech.datamarket as m; print(m.__version__)\"` with the package you use"
+      placeholder: cnovatech-datamarket 0.2.0
     validations:
       required: true
   - type: input

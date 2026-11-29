@@ -10,8 +10,8 @@ reproduce the problem, and the impact you see. We confirm receipt within two
 business days and keep you informed until the issue is resolved. We ask that
 you give us reasonable time to publish a fix before any public disclosure.
 
-Problems in the Data Market API itself, as opposed to these SDKs, go to the
-same address.
+Problems in the Data Market or Data Pharma API itself, as opposed to these
+SDKs, go to the same address.
 
 ## Supported versions
 
@@ -29,5 +29,5 @@ versions receive no fixes; upgrade to receive them.
   the constructor argument or the environment variable, nothing else.
 - Dependencies are pinned in `uv.lock` and audited in CI with `pip-audit`.
 
-If you believe a key has been exposed, revoke it in the Data Market dashboard
-and create a new one; the SDK needs no other change.
+If you believe a key has been exposed, revoke it in the dashboard of the
+product that issued it and create a new one; the SDK needs no other change.

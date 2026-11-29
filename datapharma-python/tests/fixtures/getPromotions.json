@@ -1,0 +1,88 @@
+{
+  "period_days": 30,
+  "summary": {
+    "product_count": 67,
+    "median_promo_store_pct": 81.3,
+    "median_discount_pct": 14.3,
+    "last_collected_at": "2026-11-26T16:40:38-03:00"
+  },
+  "data": [
+    {
+      "ean": "7896070601772",
+      "product_name": "BI-PROFENID CETOPROFENO 150MG 10 COMPRIMIDOS",
+      "brand": "SANOFI",
+      "category": "ANTI-INFLAMATORIOS",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/954415/de-referencia-tarja-vermelha-em-comprimido-sao-paulo.jpg?v=638298008484130000",
+      "store_count": 24,
+      "promo_store_count": 24,
+      "promo_store_pct": 100.0,
+      "median_discount_pct": 23.0,
+      "max_discount_pct": 28.6
+    },
+    {
+      "ean": "7896070601765",
+      "product_name": "PROFENID ENTERICO CETOPROFENO 100MG 20 COMPRIMIDOS",
+      "brand": "SANOFI",
+      "category": "ANTI-INFLAMATORIOS",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/953986/de-referencia-tarja-vermelha-em-comprimido-sao-paulo.jpg?v=638298008193200000",
+      "store_count": 23,
+      "promo_store_count": 23,
+      "promo_store_pct": 100.0,
+      "median_discount_pct": 15.1,
+      "max_discount_pct": 21.3
+    },
+    {
+      "ean": "7898581711186",
+      "product_name": "AMPLICTIL CLORIDRATO DE CLORPROMAZINA 40MG/ML 20ML GOTAS",
+      "brand": "SANOFI",
+      "category": "SISTEMA NERVOSO",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/954261/de-referencia-tarja-vermelha-com-retencao-em-gota-sao-paulo.jpg?v=638298008191970000",
+      "store_count": 15,
+      "promo_store_count": 15,
+      "promo_store_pct": 100.0,
+      "median_discount_pct": 10.9,
+      "max_discount_pct": 19.6
+    },
+    {
+      "ean": "7898581711247",
+      "product_name": "NEULEPTIL PERICIAZINA 40MG/ML 20ML GOTAS",
+      "brand": "SANOFI",
+      "category": "SISTEMA NERVOSO",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/954296/de-referencia-tarja-vermelha-com-retencao-em-solucao-sao-paulo.jpg?v=638298008461570000",
+      "store_count": 9,
+      "promo_store_count": 9,
+      "promo_store_pct": 100.0,
+      "median_discount_pct": 15.7,
+      "max_discount_pct": 17.2
+    },
+    {
+      "ean": "7891058999575",
+      "product_name": "VACINA HEXAVALENTE HEXAXIM SANOFI SERINGA 0,5ML+2 AGULHAS",
+      "brand": "SANOFI",
+      "category": "VACINAS",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/672086/DSP.jpg?v=637904780208230000",
+      "store_count": 8,
+      "promo_store_count": 8,
+      "promo_store_pct": 100.0,
+      "median_discount_pct": 10.8,
+      "max_discount_pct": 23.8
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 67,
+    "pages": 14
+  },
+  "usage": {
+    "query_cost": 1,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

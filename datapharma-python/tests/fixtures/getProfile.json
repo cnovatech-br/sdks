@@ -1,0 +1,52 @@
+{
+  "id": "a3b1c2d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+  "email": "analyst@example.test",
+  "name": "Analyst Example",
+  "profile": "starter",
+  "company_name": "Example Pharma Ltda",
+  "company_document": "12.345.678/0001-90",
+  "phone": null,
+  "is_verified": true,
+  "created_at": "2026-10-29T14:10:23.791608Z",
+  "subscription": {
+    "status": "trialing",
+    "plan": {
+      "code": "free",
+      "name": "Free",
+      "features": {
+        "api_access": true,
+        "sla_guaranteed": false,
+        "priority_support": false,
+        "custom_integrations": false,
+        "dedicated_account_manager": false
+      },
+      "limits": {
+        "max_api_keys": 1,
+        "requests_per_month": 50,
+        "requests_per_minute": 60,
+        "max_results_per_request": 100
+      }
+    },
+    "billing_cycle": "monthly",
+    "current_period_end": "2026-12-09T04:58:25.464809Z",
+    "cancel_at_period_end": false
+  },
+  "trial": {
+    "is_trial": true,
+    "started_at": "2026-11-25T04:58:25.464809Z",
+    "ends_at": "2026-12-09T04:58:25.464809Z",
+    "days_remaining": 12,
+    "expired": false
+  },
+  "usage": {
+    "used": 3,
+    "plan_limit": 50,
+    "remaining": 47,
+    "bonus": 0,
+    "limit": 50,
+    "can_early_renew": false,
+    "early_renewal_count": 0,
+    "early_renewal_max": 3
+  },
+  "last_login_at": "2026-11-26T12:48:37.176836Z"
+}

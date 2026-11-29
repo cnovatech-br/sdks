@@ -1,0 +1,77 @@
+{
+  "period_days": 30,
+  "summary": {
+    "product_count": 12,
+    "median_stockout_store_pct": 5.1,
+    "last_collected_at": "2026-11-26T09:00:00-03:00"
+  },
+  "data": [
+    {
+      "ean": "7891058489038",
+      "product_name": "ANALGESICO E ANTITERMICO NOVALGINA 500MG/ML DIPIRONA MONOIDRATADA 20ML",
+      "brand": "SANOFI",
+      "category": "DOR E FEBRE",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/572466/85529---analgesico-novalgina-500mg-sanofi-gotas-20ml.jpg?v=637831471615130000",
+      "store_count": 5,
+      "stockout_store_count": 1,
+      "stockout_store_pct": 20.0
+    },
+    {
+      "ean": "7896070600249",
+      "product_name": "ANTIALERGICO FENERGAN 20MG/G 30G",
+      "brand": "SANOFI",
+      "category": "DERMATOLOGICOS",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/563070/4383---fenergan-30g-creme.jpg?v=637826185892070000",
+      "store_count": 7,
+      "stockout_store_count": 1,
+      "stockout_store_pct": 14.3
+    },
+    {
+      "ean": "7897595903365",
+      "product_name": "PURAN T4 LEVOTIROXINA SODICA 88MCG 30 COMPRIMIDOS",
+      "brand": "SANOFI",
+      "category": "TIREOIDE",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/955450/de-referencia-tarja-vermelha-em-comprimido-sao-paulo.jpg?v=638298009714970000",
+      "store_count": 25,
+      "stockout_store_count": 3,
+      "stockout_store_pct": 12.0
+    },
+    {
+      "ean": "7891058000103",
+      "product_name": "ANALGESICO DORFLEX UNO 1G 20 COMPRIMIDOS",
+      "brand": "SANOFI",
+      "category": "DOR E FEBRE",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1241122/715123-Analgesico-Dorflex-Uno-1g-Enxaqueca-20-Comprimidos.jpg.jpg?v=638857841178730000",
+      "store_count": 29,
+      "stockout_store_count": 2,
+      "stockout_store_pct": 6.9
+    },
+    {
+      "ean": "7891058020316",
+      "product_name": "COLIRIO DESCONGESTIONANTE MOURA BRASIL 0,15MG/ML + 0,3MG/ML 20ML",
+      "brand": "SANOFI",
+      "category": "PARA OS OLHOS",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/546762/33154---colirio-moura-brasil-sanofi-20ml.jpg?v=637808178656030000",
+      "store_count": 32,
+      "stockout_store_count": 2,
+      "stockout_store_pct": 6.3
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 12,
+    "pages": 3
+  },
+  "usage": {
+    "query_cost": 1,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

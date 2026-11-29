@@ -8,7 +8,7 @@ make install
 
 This creates one virtual environment at the workspace root with every package
 installed in editable mode and the development tools. `uv` resolves the
-workspace, so `cnovatech-datamarket` always uses the `core` checkout next to it.
+workspace, so each product SDK always uses the `core` checkout next to it.
 
 ## Quality gates
 
@@ -23,22 +23,25 @@ workspace, so `cnovatech-datamarket` always uses the `core` checkout next to it.
 
 Run `make format` before committing. CI runs the same steps on every supported
 Python (`make matrix` does it locally), audits the locked dependencies, and
-builds both packages, installs the wheels into a clean environment and imports
+builds every package, installs the wheels into a clean environment and imports
 them from outside the checkout, so a packaging mistake fails before a release.
 
-Two targets reach the real API and need a key. Copy `.env.example` to `.env`
-at the workspace root, which git ignores, and put the key there:
+Two targets per product reach the real API and need a key. Each API issues
+its own. Copy `.env.example` to `.env` at the workspace root, which git
+ignores, and put the keys there:
 
 ```
 DATAMARKET_API_KEY=dm_...
+DATAPHARMA_API_KEY=dm_...
 ```
 
-`make live` runs the smoke tests (free endpoints only) and `make capture`
-calls every endpoint once through the SDK and refreshes the test fixtures
-(about 21 quota units); run it before every release, so the fixtures and the
-contract test reflect what the API returns today. Use a key of an ordinary
-account, not an administrative one, so that quota and rate-limit information
-behaves as it does for users. Any script runs the same way:
+`make live` and `make live-pharma` run the smoke tests (free endpoints only);
+`make capture` and `make capture-pharma` call every endpoint once through the
+SDK and refresh the test fixtures (about 31 quota units each). Run them before
+every release, so the fixtures and the contract test reflect what each API
+returns today. Use a key of an ordinary account, not an administrative one, so
+that quota and rate-limit information behaves as it does for users. Any script
+runs the same way:
 
 ```bash
 uv run --env-file .env python script.py
@@ -57,6 +60,9 @@ sdks/
 │   │   ├── models/            one module per resource
 │   │   └── resources/         one class per endpoint group; _operations.py defines each call
 │   └── tests/                 offline tests with httpx.MockTransport; test_live.py needs --live
+├── datapharma-python/         cnovatech-datapharma (cnovatech.datapharma)
+│   ├── src/cnovatech/datapharma/   same layout: DataPharma, AsyncDataPharma
+│   └── tests/
 ├── scripts/                   release checks and the fixture capture
 └── .github/                   workflows (ci.yml, release.yml), Dependabot, issue and PR templates, CODEOWNERS
 ```
@@ -80,7 +86,8 @@ Rules of thumb:
 
 Use [Conventional Commits](https://www.conventionalcommits.org/) with the
 package as scope when the change is specific to one:
-`feat(datamarket): add stores.find`, `fix(core): honour Retry-After`.
+`feat(datamarket): add stores.find`, `feat(datapharma): add stores.find`,
+`fix(core): honour Retry-After`.
 Update the package's `CHANGELOG.md` under *Unreleased* in the same change.
 
 ## Versioning and support
@@ -93,7 +100,7 @@ Update the package's `CHANGELOG.md` under *Unreleased* in the same change.
   two minor releases before it is removed.
 - `cnovatech.sdk_core` is internal to the product SDKs. It is published so that
   they can depend on it, but it makes no stability promise; user code imports
-  from `cnovatech.datamarket` only.
+  from `cnovatech.datamarket` or `cnovatech.datapharma` only.
 - The supported Python versions are the ones in the CI test matrix. A version
   is dropped in a minor release, announced in the changelog.
 - Fixes land on the latest release only; see [SECURITY.md](SECURITY.md) for
@@ -110,17 +117,19 @@ Update the package's `CHANGELOG.md` under *Unreleased* in the same change.
 
 To release:
 
-1. Run `make capture` and commit any fixture change.
-2. Set the new version in `core/pyproject.toml` and
-   `datamarket-python/pyproject.toml`, move the *Unreleased* entries of each
-   `CHANGELOG.md` under a `## [version]` heading with the date, and run
-   `uv lock`.
+1. Run `make capture` and `make capture-pharma` and commit any fixture change.
+2. Set the new version in `core/pyproject.toml`,
+   `datamarket-python/pyproject.toml` and `datapharma-python/pyproject.toml`,
+   move the product SDKs' pin on `cnovatech-sdk-core` to the new minor series,
+   move the *Unreleased* entries of each `CHANGELOG.md` under a `## [version]`
+   heading with the date, and run `uv lock`.
 3. Commit, then tag: `git tag v0.1.0 && git push origin v0.1.0`.
-4. `release.yml` checks that both packages declare the tagged version and have
+4. `release.yml` checks that every package declares the tagged version and has
    a changelog section for it, runs the whole CI workflow as its quality gate,
    and publishes the distributions built there to TestPyPI, the core first,
    with PEP 740 attestations. A final version then continues to PyPI through
-   the `pypi-core` and `pypi` environments; pre-releases stop at TestPyPI.
+   the `pypi-core`, `pypi` and `pypi-datapharma` environments; pre-releases
+   stop at TestPyPI.
 
 Dependabot proposes weekly updates to the pinned GitHub Actions and to
 `uv.lock` (`.github/dependabot.yml`); actions are pinned by commit SHA with the
@@ -138,6 +147,7 @@ attached to the project.
 |---|---|---|
 | `cnovatech-sdk-core` | `testpypi-core` | `pypi-core` |
 | `cnovatech-datamarket` | `testpypi` | `pypi` |
+| `cnovatech-datapharma` | `testpypi-datapharma` | `pypi-datapharma` |
 
 Installing a pre-release from TestPyPI, which does not mirror every dependency:
 

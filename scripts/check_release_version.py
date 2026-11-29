@@ -25,6 +25,7 @@ WORKSPACE_ROOT = Path(__file__).resolve().parent.parent
 PACKAGE_DIRECTORIES = (
     WORKSPACE_ROOT / "core",
     WORKSPACE_ROOT / "datamarket-python",
+    WORKSPACE_ROOT / "datapharma-python",
 )
 FINAL_VERSION = re.compile(r"^\d+\.\d+\.\d+$")
 

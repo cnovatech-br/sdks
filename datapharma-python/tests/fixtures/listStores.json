@@ -1,0 +1,66 @@
+{
+  "data": [
+    {
+      "store_id": "2c8af1ee-a2ae-4ea1-94b2-e0741b769c2d",
+      "store_name": "A Nossa Drogaria",
+      "city": "Duque de Caxias",
+      "state": "RJ",
+      "channel": "e-commerce",
+      "omnichannel": true,
+      "product_count": 9999,
+      "last_collected_date": "2026-11-26"
+    },
+    {
+      "store_id": "d46422fc-de51-43b8-9449-04c27bb40203",
+      "store_name": "Araujo",
+      "city": "Belo Horizonte",
+      "state": "MG",
+      "channel": "e-commerce",
+      "omnichannel": false,
+      "product_count": 22347,
+      "last_collected_date": "2026-11-26"
+    },
+    {
+      "store_id": "d4df6a6b-c328-4cde-afec-8d25e2fb5f85",
+      "store_name": "Coop Drogaria",
+      "city": "Santo André",
+      "state": "SP",
+      "channel": "e-commerce",
+      "omnichannel": false,
+      "product_count": 10377,
+      "last_collected_date": "2026-11-26"
+    },
+    {
+      "store_id": "21874267-e88f-4df7-90ea-506be48299df",
+      "store_name": "Drogafuji",
+      "city": "Brasília",
+      "state": "DF",
+      "channel": "e-commerce",
+      "omnichannel": false,
+      "product_count": 8910,
+      "last_collected_date": "2026-11-24"
+    },
+    {
+      "store_id": "5e9509f6-ab13-48ed-a86c-ed5908c4cd7b",
+      "store_name": "Drogal",
+      "city": "Piracicaba",
+      "state": "SP",
+      "channel": "e-commerce",
+      "omnichannel": false,
+      "product_count": 21305,
+      "last_collected_date": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 32,
+    "pages": 7
+  },
+  "usage": {
+    "query_cost": 1,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

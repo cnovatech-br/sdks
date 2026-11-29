@@ -1,0 +1,96 @@
+{
+  "data": [
+    {
+      "ean": "7891058017507",
+      "product_name": "ANALGESICO E RELAXANTE MUSCULAR DORFLEX 300MG + 35MG + 50MG 36 COMPRIMIDOS",
+      "brand": "SANOFI",
+      "category": "RELAXANTES MUSCULARES",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1241082/574503-Analgesico-Dorflex-36-Comprimidos.jpg.jpg?v=638857837757700000",
+      "store_count": 32,
+      "availability_pct": 100.0,
+      "min_price": 16.19,
+      "max_price": 24.95,
+      "avg_price": 21.08,
+      "median_price": 20.46,
+      "price_range": 8.76,
+      "price_cv_pct": 13.5
+    },
+    {
+      "ean": "7891058020316",
+      "product_name": "COLIRIO DESCONGESTIONANTE MOURA BRASIL 0,15MG/ML + 0,3MG/ML 20ML",
+      "brand": "SANOFI",
+      "category": "PARA OS OLHOS",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/546762/33154---colirio-moura-brasil-sanofi-20ml.jpg?v=637808178656030000",
+      "store_count": 32,
+      "availability_pct": 93.8,
+      "min_price": 19.8,
+      "max_price": 28.72,
+      "avg_price": 24.72,
+      "median_price": 25.18,
+      "price_range": 8.92,
+      "price_cv_pct": 8.6
+    },
+    {
+      "ean": "7897595901316",
+      "product_name": "PURAN T4 LEVOTIROXINA SODICA 50MCG 30 COMPRIMIDOS",
+      "brand": "SANOFI",
+      "category": "TIREOIDE",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/955823/de-referencia-tarja-vermelha-em-comprimido-sao-paulo.jpg?v=638298007696500000",
+      "store_count": 30,
+      "availability_pct": 96.7,
+      "min_price": 14.67,
+      "max_price": 20.83,
+      "avg_price": 17.94,
+      "median_price": 17.89,
+      "price_range": 6.16,
+      "price_cv_pct": 9.4
+    },
+    {
+      "ean": "7891058000103",
+      "product_name": "ANALGESICO DORFLEX UNO 1G 20 COMPRIMIDOS",
+      "brand": "SANOFI",
+      "category": "DOR E FEBRE",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1241122/715123-Analgesico-Dorflex-Uno-1g-Enxaqueca-20-Comprimidos.jpg.jpg?v=638857841178730000",
+      "store_count": 29,
+      "availability_pct": 93.1,
+      "min_price": 21.3,
+      "max_price": 31.04,
+      "avg_price": 25.71,
+      "median_price": 26.28,
+      "price_range": 9.74,
+      "price_cv_pct": 11.0
+    },
+    {
+      "ean": "7897595901033",
+      "product_name": "PURAN T4 LEVOTIROXINA SODICA 100MCG 30 COMPRIMIDOS",
+      "brand": "SANOFI",
+      "category": "TIREOIDE",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/953754/de-referencia-tarja-vermelha-em-comprimido-sao-paulo.jpg?v=638298007753670000",
+      "store_count": 29,
+      "availability_pct": 96.6,
+      "min_price": 12.6,
+      "max_price": 17.73,
+      "avg_price": 15.39,
+      "median_price": 15.23,
+      "price_range": 5.13,
+      "price_cv_pct": 8.6
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 160,
+    "pages": 32
+  },
+  "usage": {
+    "query_cost": 1,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}
