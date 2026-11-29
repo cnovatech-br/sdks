@@ -1,0 +1,107 @@
+{
+  "store": {
+    "store_id": "2c8af1ee-a2ae-4ea1-94b2-e0741b769c2d",
+    "store_name": "A Nossa Drogaria",
+    "city": "Duque de Caxias",
+    "state": "RJ",
+    "channel": "e-commerce"
+  },
+  "competitor": {
+    "store_id": "d46422fc-de51-43b8-9449-04c27bb40203",
+    "store_name": "Araujo",
+    "city": "Belo Horizonte",
+    "state": "MG",
+    "channel": "e-commerce"
+  },
+  "summary": {
+    "common_product_count": 5086,
+    "below_count": 1600,
+    "aligned_count": 871,
+    "above_count": 1729,
+    "unavailable_count": 886
+  },
+  "data": [
+    {
+      "ean": "7896436906459",
+      "product_name": "INALADOR NEBULIZADOR ULTRASSONICO OMRON NE-U702 RESPIRAMAX",
+      "brand": "OMRON",
+      "department": "MEDICAMENTOS",
+      "category": "APARELHOS PARA SAUDE",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1527598/27987---Inalador-Ultrassonico-NS-Respiramax-Bivolt-Automatico-1.jpg?v=639008144886400000",
+      "price": 304.99,
+      "available": true,
+      "competitor_price": 89.99,
+      "competitor_available": true,
+      "price_diff_pct": 238.92,
+      "price_position": "above"
+    },
+    {
+      "ean": "7898148291267",
+      "product_name": "METFORMINA 500MG GENERICO PRATI DONADUZZI 30 COMPRIMIDOS REVESTIDOS",
+      "brand": "PRATI DONADUZZI",
+      "department": "MEDICAMENTOS",
+      "category": "DIABETES",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/456722/521434---metformina-500mg-generico-30-capsulas.jpg?v=638298015324000000",
+      "price": 10.99,
+      "available": true,
+      "competitor_price": 3.49,
+      "competitor_available": true,
+      "price_diff_pct": 214.9,
+      "price_position": "above"
+    },
+    {
+      "ean": "7896862918583",
+      "product_name": "HIDROCLOROTIAZIDA 25MG GENERICO MEDQUIMICA 30 COMPRIMIDOS",
+      "brand": "MEDQUIMICA",
+      "department": "MEDICAMENTOS",
+      "category": "CARDIOLOGICOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/931050/VSPM-G.jpg?v=638300380232130000",
+      "price": 2.99,
+      "available": true,
+      "competitor_price": 0.99,
+      "competitor_available": true,
+      "price_diff_pct": 202.02,
+      "price_position": "above"
+    },
+    {
+      "ean": "7899547510003",
+      "product_name": "DICLORIDRATO DE BETAISTINA 16MG 30 COMPRIMIDOS GENERICO PRATI-DONADUZZI",
+      "brand": "DICLORIDRATO DE BETAISTINA",
+      "department": "MEDICAMENTOS",
+      "category": "ESTOMAGO FIGADO E INTESTINO",
+      "image_url": "https://paguemenos.vteximg.com.br/arquivos/ids/1084506/GENERICO-TARJA-VERMELHA.jpg?v=639056519378530000",
+      "price": 18.99,
+      "available": true,
+      "competitor_price": 6.99,
+      "competitor_available": true,
+      "price_diff_pct": 171.67,
+      "price_position": "above"
+    },
+    {
+      "ean": "7896090611911",
+      "product_name": "ANALGESICO E ANTITERMICO SONRIDOR RAPID 500MG 10 COMPRIMIDOS",
+      "brand": "SONRIDOR",
+      "department": "MEDICAMENTOS",
+      "category": "DOR E FEBRE",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1749197/884618---Analgesico-e-Antitermico-Sonridor-Rapid-500mg-10-Comprimidos.jpg?v=639083201262000000",
+      "price": 7.99,
+      "available": true,
+      "competitor_price": 2.99,
+      "competitor_available": true,
+      "price_diff_pct": 167.22,
+      "price_position": "above"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 5086,
+    "pages": 1018
+  },
+  "usage": {
+    "query_cost": 2,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

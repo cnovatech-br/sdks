@@ -1,0 +1,169 @@
+{
+  "ean": "7891058000103",
+  "product_name": "ANALGESICO DORFLEX UNO 1G 20 COMPRIMIDOS",
+  "brand": "SANOFI",
+  "category": "DOR E FEBRE",
+  "department": "MEDICAMENTOS",
+  "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1241122/715123-Analgesico-Dorflex-Uno-1g-Enxaqueca-20-Comprimidos.jpg.jpg?v=638857841178730000",
+  "period_days": 30,
+  "summary": {
+    "store_count": 28,
+    "stockout_store_count": 1,
+    "stockout_store_pct": 3.6,
+    "stockout_in_period_store_count": 1,
+    "stockout_day_count": 7,
+    "stockout_state_count": 1,
+    "median_unavailable_day_count": 6.0,
+    "never_available_store_count": 2,
+    "last_collected_date": "2026-11-25"
+  },
+  "by_day": [
+    {
+      "date": "2026-10-30",
+      "store_count": 28,
+      "unavailable_store_count": 0,
+      "unavailable_store_pct": 0.0
+    },
+    {
+      "date": "2026-10-31",
+      "store_count": 28,
+      "unavailable_store_count": 0,
+      "unavailable_store_pct": 0.0
+    },
+    {
+      "date": "2026-11-01",
+      "store_count": 28,
+      "unavailable_store_count": 0,
+      "unavailable_store_pct": 0.0
+    },
+    {
+      "date": "2026-11-02",
+      "store_count": 28,
+      "unavailable_store_count": 0,
+      "unavailable_store_pct": 0.0
+    },
+    {
+      "date": "2026-11-03",
+      "store_count": 28,
+      "unavailable_store_count": 0,
+      "unavailable_store_pct": 0.0
+    }
+  ],
+  "by_state": [
+    {
+      "state": "SP",
+      "store_count": 10,
+      "stockout_store_count": 1,
+      "stockout_store_pct": 10.0
+    },
+    {
+      "state": "RJ",
+      "store_count": 6,
+      "stockout_store_count": 0,
+      "stockout_store_pct": 0.0
+    },
+    {
+      "state": "CE",
+      "store_count": 2,
+      "stockout_store_count": 0,
+      "stockout_store_pct": 0.0
+    },
+    {
+      "state": "MG",
+      "store_count": 2,
+      "stockout_store_count": 0,
+      "stockout_store_pct": 0.0
+    },
+    {
+      "state": "RS",
+      "store_count": 2,
+      "stockout_store_count": 0,
+      "stockout_store_pct": 0.0
+    }
+  ],
+  "data": [
+    {
+      "store_id": "d4df6a6b-c328-4cde-afec-8d25e2fb5f85",
+      "store_name": "Coop Drogaria",
+      "city": "Santo André",
+      "state": "SP",
+      "product_url": "https://www.coopdrogaria.com.br/dorflex-uno-sanofi-1g--com-20-comprimidos-1/p",
+      "available": false,
+      "unavailable_since_date": "2026-11-23",
+      "unavailable_day_count": 6,
+      "last_available_date": "2026-11-18",
+      "last_collected_date": "2026-11-23",
+      "periods": [
+        {
+          "start_date": "2026-11-23",
+          "end_date": null,
+          "day_count": 6
+        }
+      ]
+    },
+    {
+      "store_id": "2c8af1ee-a2ae-4ea1-94b2-e0741b769c2d",
+      "store_name": "A Nossa Drogaria",
+      "city": "Duque de Caxias",
+      "state": "RJ",
+      "product_url": "https://www.anossadrogaria.com.br/analgesico-dorflex-uno-enxaqueca-1g-com-20-comprimidos-sanofi/p",
+      "available": true,
+      "unavailable_since_date": null,
+      "unavailable_day_count": 0,
+      "last_available_date": "2026-11-23",
+      "last_collected_date": "2026-11-23",
+      "periods": []
+    },
+    {
+      "store_id": "d46422fc-de51-43b8-9449-04c27bb40203",
+      "store_name": "Araujo",
+      "city": "Belo Horizonte",
+      "state": "MG",
+      "product_url": "https://www.araujo.com.br/dorflex-uno-enxaqueca-dipirona-1g-20-comprimidos/2718.html",
+      "available": true,
+      "unavailable_since_date": null,
+      "unavailable_day_count": 0,
+      "last_available_date": "2026-11-24",
+      "last_collected_date": "2026-11-24",
+      "periods": []
+    },
+    {
+      "store_id": "5e9509f6-ab13-48ed-a86c-ed5908c4cd7b",
+      "store_name": "Drogal",
+      "city": "Piracicaba",
+      "state": "SP",
+      "product_url": "https://www.drogal.com.br/dorflex-uno-1g-20-comprimidos/p",
+      "available": true,
+      "unavailable_since_date": null,
+      "unavailable_day_count": 0,
+      "last_available_date": "2026-11-23",
+      "last_collected_date": "2026-11-23",
+      "periods": []
+    },
+    {
+      "store_id": "7e8257e8-b9cf-4dad-a10c-3203b017b4e2",
+      "store_name": "Drogaraia",
+      "city": "São Paulo",
+      "state": "SP",
+      "product_url": "https://www.drogaraia.com.br/dorflex-uno-enxaqueca-g-com-20-comprimidos.html",
+      "available": true,
+      "unavailable_since_date": null,
+      "unavailable_day_count": 0,
+      "last_available_date": "2026-11-25",
+      "last_collected_date": "2026-11-25",
+      "periods": []
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 28,
+    "pages": 6
+  },
+  "usage": {
+    "query_cost": 1,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

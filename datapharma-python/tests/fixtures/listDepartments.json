@@ -1,0 +1,144 @@
+{
+  "summary": {
+    "department_count": 9,
+    "category_count": 250
+  },
+  "data": [
+    {
+      "department": "HIGIENE E BELEZA",
+      "product_count": 29194,
+      "categories": [
+        {
+          "category": "CABELO",
+          "product_count": 7095
+        },
+        {
+          "category": "MAQUIAGEM",
+          "product_count": 2133
+        },
+        {
+          "category": "HIGIENE BUCAL",
+          "product_count": 1938
+        },
+        {
+          "category": "BELEZA",
+          "product_count": 1756
+        },
+        {
+          "category": "HIGIENE PESSOAL",
+          "product_count": 1724
+        }
+      ]
+    },
+    {
+      "department": "MEDICAMENTOS",
+      "product_count": 24046,
+      "categories": [
+        {
+          "category": "VITAMINAS E SUPLEMENTOS",
+          "product_count": 2693
+        },
+        {
+          "category": "MEDICAMENTOS",
+          "product_count": 2511
+        },
+        {
+          "category": "PRIMEIROS SOCORROS",
+          "product_count": 1781
+        },
+        {
+          "category": "ESTOMAGO FIGADO E INTESTINO",
+          "product_count": 1663
+        },
+        {
+          "category": "DOR E FEBRE",
+          "product_count": 1491
+        }
+      ]
+    },
+    {
+      "department": "CONVENIENCIA",
+      "product_count": 7820,
+      "categories": [
+        {
+          "category": "ALIMENTOS",
+          "product_count": 1533
+        },
+        {
+          "category": "ROUPAS",
+          "product_count": 976
+        },
+        {
+          "category": "UTILIDADES",
+          "product_count": 712
+        },
+        {
+          "category": "ALIMENTACAO ESPECIAL",
+          "product_count": 676
+        },
+        {
+          "category": "BOMBONIERE",
+          "product_count": 550
+        }
+      ]
+    },
+    {
+      "department": "DERMOCOSMETICOS",
+      "product_count": 6617,
+      "categories": [
+        {
+          "category": "ROSTO",
+          "product_count": 1607
+        },
+        {
+          "category": "CORPO",
+          "product_count": 891
+        },
+        {
+          "category": "PROTETOR SOLAR",
+          "product_count": 851
+        },
+        {
+          "category": "MAQUIAGEM",
+          "product_count": 700
+        },
+        {
+          "category": "PERFUMES",
+          "product_count": 430
+        }
+      ]
+    },
+    {
+      "department": "SAUDE E BEM ESTAR",
+      "product_count": 5646,
+      "categories": [
+        {
+          "category": "ORTOPEDICOS",
+          "product_count": 1243
+        },
+        {
+          "category": "APARELHOS PARA SAUDE",
+          "product_count": 1081
+        },
+        {
+          "category": "PRIMEIROS SOCORROS",
+          "product_count": 811
+        },
+        {
+          "category": "MEDICAMENTOS",
+          "product_count": 724
+        },
+        {
+          "category": "VITAMINAS E SUPLEMENTOS",
+          "product_count": 216
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "query_cost": 1,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

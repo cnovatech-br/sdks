@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": 4183,
+      "endpoint": "/api/v1/pharma/products/ean/7891058000103/stockouts",
+      "method": "GET",
+      "status_code": 200,
+      "response_time_ms": 176,
+      "ip_address": "203.0.113.10",
+      "created_at": "2026-11-26T12:51:07.106188Z",
+      "query_params": {
+        "days": 30,
+        "page": 1,
+        "limit": 5
+      },
+      "api_key_prefix": "dm_12ab",
+      "user_email": null,
+      "user_name": null,
+      "user_company": null,
+      "user_company_document": null
+    },
+    {
+      "id": 4182,
+      "endpoint": "/api/v1/pharma/products/catalog",
+      "method": "GET",
+      "status_code": 200,
+      "response_time_ms": 912,
+      "ip_address": "203.0.113.10",
+      "created_at": "2026-11-26T12:50:43.878868Z",
+      "query_params": {
+        "page": 1,
+        "limit": 5,
+        "search": "dorflex uno"
+      },
+      "api_key_prefix": "dm_12ab",
+      "user_email": null,
+      "user_name": null,
+      "user_company": null,
+      "user_company_document": null
+    },
+    {
+      "id": 4171,
+      "endpoint": "/api/v1/pharma/stores",
+      "method": "GET",
+      "status_code": 200,
+      "response_time_ms": 250,
+      "ip_address": "203.0.113.10",
+      "created_at": "2026-11-25T05:02:11.544978Z",
+      "query_params": {
+        "page": 1,
+        "limit": 5
+      },
+      "api_key_prefix": "dm_12ab",
+      "user_email": null,
+      "user_name": null,
+      "user_company": null,
+      "user_company_document": null
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 3,
+    "pages": 1
+  },
+  "summary": {
+    "request_count": 3,
+    "success_pct": 100,
+    "median_response_time_ms": 250,
+    "error_count": 0
+  }
+}

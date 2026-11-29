@@ -1,0 +1,231 @@
+{
+  "ean": "7891058000103",
+  "product_name": "ANALGESICO DORFLEX UNO 1G 20 COMPRIMIDOS",
+  "brand": "SANOFI",
+  "category": "DOR E FEBRE",
+  "department": "MEDICAMENTOS",
+  "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1241122/715123-Analgesico-Dorflex-Uno-1g-Enxaqueca-20-Comprimidos.jpg.jpg?v=638857841178730000",
+  "period_days": 30,
+  "summary": {
+    "store_count": 28,
+    "promo_store_count": 25,
+    "promo_store_pct": 89.3,
+    "on_promotion_store_count": 22,
+    "median_list_price": 31.43,
+    "median_price": 25.99,
+    "min_price": 21.3,
+    "max_price": 29.4,
+    "median_discount_pct": 18.3,
+    "max_discount_pct": 33.4,
+    "promo_day_count": 31,
+    "last_promo_date": "2026-11-25"
+  },
+  "by_day": [
+    {
+      "date": "2026-10-30",
+      "store_count": 28,
+      "promo_store_count": 21,
+      "promo_store_pct": 75.0,
+      "median_discount_pct": 12.1
+    },
+    {
+      "date": "2026-10-31",
+      "store_count": 28,
+      "promo_store_count": 21,
+      "promo_store_pct": 75.0,
+      "median_discount_pct": 12.1
+    },
+    {
+      "date": "2026-11-01",
+      "store_count": 28,
+      "promo_store_count": 21,
+      "promo_store_pct": 75.0,
+      "median_discount_pct": 12.1
+    },
+    {
+      "date": "2026-11-02",
+      "store_count": 28,
+      "promo_store_count": 21,
+      "promo_store_pct": 75.0,
+      "median_discount_pct": 12.1
+    },
+    {
+      "date": "2026-11-03",
+      "store_count": 28,
+      "promo_store_count": 21,
+      "promo_store_pct": 75.0,
+      "median_discount_pct": 12.1
+    }
+  ],
+  "by_state": [
+    {
+      "state": "SP",
+      "store_count": 10,
+      "promo_store_count": 9,
+      "promo_store_pct": 90.0
+    },
+    {
+      "state": "RJ",
+      "store_count": 6,
+      "promo_store_count": 5,
+      "promo_store_pct": 83.3
+    },
+    {
+      "state": "CE",
+      "store_count": 2,
+      "promo_store_count": 2,
+      "promo_store_pct": 100.0
+    },
+    {
+      "state": "MG",
+      "store_count": 2,
+      "promo_store_count": 2,
+      "promo_store_pct": 100.0
+    },
+    {
+      "state": "RS",
+      "store_count": 2,
+      "promo_store_count": 1,
+      "promo_store_pct": 50.0
+    }
+  ],
+  "data": [
+    {
+      "store_id": "51fbf5b5-9bd7-4e3c-9b69-c4c00f175cc4",
+      "store_name": "Drogarias Pacheco",
+      "city": "Rio de Janeiro",
+      "state": "RJ",
+      "product_url": "https://www.drogariaspacheco.com.br/analgesico-dorflex-uno-1g-enxaqueca-20-comprimidos/p",
+      "on_promotion": true,
+      "list_price": 33.04,
+      "price": 21.99,
+      "discount_pct": 33.4,
+      "promo_day_count": 13,
+      "min_discount_pct": 33.4,
+      "max_discount_pct": 33.4,
+      "median_discount_pct": 33.4,
+      "last_promo_date": "2026-11-23",
+      "periods": [
+        {
+          "start_date": "2026-11-11",
+          "end_date": "2026-11-23",
+          "list_price": 33.04,
+          "price": 21.99,
+          "discount_pct": 33.4
+        }
+      ]
+    },
+    {
+      "store_id": "d46422fc-de51-43b8-9449-04c27bb40203",
+      "store_name": "Araujo",
+      "city": "Belo Horizonte",
+      "state": "MG",
+      "product_url": "https://www.araujo.com.br/dorflex-uno-enxaqueca-dipirona-1g-20-comprimidos/2718.html",
+      "on_promotion": true,
+      "list_price": 31.43,
+      "price": 21.99,
+      "discount_pct": 30.0,
+      "promo_day_count": 1,
+      "min_discount_pct": 30.0,
+      "max_discount_pct": 30.0,
+      "median_discount_pct": 30.0,
+      "last_promo_date": "2026-11-24",
+      "periods": [
+        {
+          "start_date": "2026-11-24",
+          "end_date": "2026-11-24",
+          "list_price": 31.43,
+          "price": 21.99,
+          "discount_pct": 30.0
+        }
+      ]
+    },
+    {
+      "store_id": "7e8257e8-b9cf-4dad-a10c-3203b017b4e2",
+      "store_name": "Drogaraia",
+      "city": "São Paulo",
+      "state": "SP",
+      "product_url": "https://www.drogaraia.com.br/dorflex-uno-enxaqueca-g-com-20-comprimidos.html",
+      "on_promotion": true,
+      "list_price": 31.43,
+      "price": 21.99,
+      "discount_pct": 30.0,
+      "promo_day_count": 1,
+      "min_discount_pct": 30.0,
+      "max_discount_pct": 30.0,
+      "median_discount_pct": 30.0,
+      "last_promo_date": "2026-11-25",
+      "periods": [
+        {
+          "start_date": "2026-11-25",
+          "end_date": "2026-11-25",
+          "list_price": 31.43,
+          "price": 21.99,
+          "discount_pct": 30.0
+        }
+      ]
+    },
+    {
+      "store_id": "b5af6511-2fea-4007-8c70-e24935a7546e",
+      "store_name": "Drogaria Sao Paulo",
+      "city": "São Paulo",
+      "state": "SP",
+      "product_url": "https://www.drogariasaopaulo.com.br/analgesico-dorflex-uno-1g-enxaqueca-20-comprimidos/p",
+      "on_promotion": true,
+      "list_price": 31.43,
+      "price": 21.99,
+      "discount_pct": 30.0,
+      "promo_day_count": 14,
+      "min_discount_pct": 12.5,
+      "max_discount_pct": 30.0,
+      "median_discount_pct": 30.0,
+      "last_promo_date": "2026-11-23",
+      "periods": [
+        {
+          "start_date": "2026-11-10",
+          "end_date": "2026-11-23",
+          "list_price": 31.43,
+          "price": 21.99,
+          "discount_pct": 30.0
+        }
+      ]
+    },
+    {
+      "store_id": "b7d676f4-684a-4892-860f-16d73ca76160",
+      "store_name": "Drogasil",
+      "city": "São Paulo",
+      "state": "SP",
+      "product_url": "https://www.drogasil.com.br/dorflex-uno-enxaqueca-g-com-20-comprimidos.html",
+      "on_promotion": true,
+      "list_price": 31.43,
+      "price": 21.99,
+      "discount_pct": 30.0,
+      "promo_day_count": 1,
+      "min_discount_pct": 30.0,
+      "max_discount_pct": 30.0,
+      "median_discount_pct": 30.0,
+      "last_promo_date": "2026-11-25",
+      "periods": [
+        {
+          "start_date": "2026-11-25",
+          "end_date": "2026-11-25",
+          "list_price": 31.43,
+          "price": 21.99,
+          "discount_pct": 30.0
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 25,
+    "pages": 5
+  },
+  "usage": {
+    "query_cost": 1,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "ean": "7891058000103",
+  "product_name": "ANALGESICO DORFLEX UNO 1G 20 COMPRIMIDOS",
+  "brand": "SANOFI",
+  "category": "DOR E FEBRE",
+  "department": "MEDICAMENTOS",
+  "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1241122/715123-Analgesico-Dorflex-Uno-1g-Enxaqueca-20-Comprimidos.jpg.jpg?v=638857841178730000",
+  "period_days": 30,
+  "summary": {
+    "store_count": 28,
+    "repriced_store_count": 12,
+    "repriced_store_pct": 42.9,
+    "price_change_count": 12,
+    "price_increase_store_count": 9,
+    "price_decrease_store_count": 3,
+    "median_price": 26.59,
+    "min_price": 21.3,
+    "max_price": 31.04,
+    "price_variation_pct": 20.6,
+    "last_collected_date": "2026-11-25"
+  },
+  "by_state": [
+    {
+      "state": "SP",
+      "store_count": 10,
+      "repriced_store_count": 4,
+      "repriced_store_pct": 40.0
+    },
+    {
+      "state": "RJ",
+      "store_count": 6,
+      "repriced_store_count": 3,
+      "repriced_store_pct": 50.0
+    },
+    {
+      "state": "CE",
+      "store_count": 2,
+      "repriced_store_count": 1,
+      "repriced_store_pct": 50.0
+    },
+    {
+      "state": "MG",
+      "store_count": 2,
+      "repriced_store_count": 1,
+      "repriced_store_pct": 50.0
+    },
+    {
+      "state": "RS",
+      "store_count": 2,
+      "repriced_store_count": 0,
+      "repriced_store_pct": 0.0
+    }
+  ],
+  "data": [
+    {
+      "store_id": "d4df6a6b-c328-4cde-afec-8d25e2fb5f85",
+      "store_name": "Coop Drogaria",
+      "city": "Santo André",
+      "state": "SP",
+      "product_url": "https://www.coopdrogaria.com.br/dorflex-uno-sanofi-1g--com-20-comprimidos-1/p",
+      "price": 21.3,
+      "price_change_count": 1,
+      "min_price": 21.3,
+      "max_price": 28.1,
+      "price_variation_pct": 31.9,
+      "price_diff_pct": -19.89,
+      "last_collected_date": "2026-11-18",
+      "changes": [
+        {
+          "change_date": "2026-11-18",
+          "previous_price": 28.1,
+          "price": 21.3,
+          "change_pct": -24.2
+        }
+      ]
+    },
+    {
+      "store_id": "5e9509f6-ab13-48ed-a86c-ed5908c4cd7b",
+      "store_name": "Drogal",
+      "city": "Piracicaba",
+      "state": "SP",
+      "product_url": "https://www.drogal.com.br/dorflex-uno-1g-20-comprimidos/p",
+      "price": 22.39,
+      "price_change_count": 1,
+      "min_price": 21.99,
+      "max_price": 22.39,
+      "price_variation_pct": 1.8,
+      "price_diff_pct": -15.8,
+      "last_collected_date": "2026-11-23",
+      "changes": [
+        {
+          "change_date": "2026-11-18",
+          "previous_price": 21.99,
+          "price": 22.39,
+          "change_pct": 1.8
+        }
+      ]
+    },
+    {
+      "store_id": "e44f2225-1f1b-48d5-84e1-e25606adfc65",
+      "store_name": "Drogaria Catarinense",
+      "city": "Joinville",
+      "state": "SC",
+      "product_url": "https://www.drogariacatarinense.com.br/dorflex-uno-dipirona-1g-enxaqueca-20-comprimidos/p",
+      "price": 21.99,
+      "price_change_count": 1,
+      "min_price": 21.99,
+      "max_price": 26.79,
+      "price_variation_pct": 21.8,
+      "price_diff_pct": -17.3,
+      "last_collected_date": "2026-11-23",
+      "changes": [
+        {
+          "change_date": "2026-11-23",
+          "previous_price": 26.79,
+          "price": 21.99,
+          "change_pct": -17.9
+        }
+      ]
+    },
+    {
+      "store_id": "eb35440b-0b04-4b90-bdf0-848c9f3e5395",
+      "store_name": "Drogaria Globo",
+      "city": "Teresina",
+      "state": "PI",
+      "product_url": "https://www.drogariaglobo.com.br/dorflex-uno-1g-20-comprimidos/p",
+      "price": 27.8,
+      "price_change_count": 1,
+      "min_price": 26.21,
+      "max_price": 27.8,
+      "price_variation_pct": 6.1,
+      "price_diff_pct": 4.55,
+      "last_collected_date": "2026-11-23",
+      "changes": [
+        {
+          "change_date": "2026-11-18",
+          "previous_price": 26.21,
+          "price": 27.8,
+          "change_pct": 6.1
+        }
+      ]
+    },
+    {
+      "store_id": "a56edf24-9e8a-455d-b24f-d7657dd61c7a",
+      "store_name": "Drogaria Rosario",
+      "city": "Brasília",
+      "state": "DF",
+      "product_url": "https://www.drogariarosario.com.br/dorflex-uno-enxaqueca-1g-com-20-comprimidos/p",
+      "price": 27.39,
+      "price_change_count": 1,
+      "min_price": 21.99,
+      "max_price": 27.39,
+      "price_variation_pct": 24.6,
+      "price_diff_pct": 3.01,
+      "last_collected_date": "2026-11-23",
+      "changes": [
+        {
+          "change_date": "2026-11-23",
+          "previous_price": 21.99,
+          "price": 27.39,
+          "change_pct": 24.6
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 12,
+    "pages": 3
+  },
+  "usage": {
+    "query_cost": 1,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

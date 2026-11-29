@@ -20,6 +20,7 @@ resolution-markers = [
 [manifest]
 members = [
     "cnovatech-datamarket",
+    "cnovatech-datapharma",
     "cnovatech-sdk-core",
 ]
 
@@ -144,6 +145,26 @@ wheels = [
 name = "cnovatech-datamarket"
 version = "0.2.0"
 source = { editable = "datamarket-python" }
+dependencies = [
+    { name = "cnovatech-sdk-core" },
+]
+
+[package.optional-dependencies]
+pandas = [
+    { name = "cnovatech-sdk-core", extra = ["pandas"] },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "cnovatech-sdk-core", editable = "core" },
+    { name = "cnovatech-sdk-core", extras = ["pandas"], marker = "extra == 'pandas'", editable = "core" },
+]
+provides-extras = ["pandas"]
+
+[[package]]
+name = "cnovatech-datapharma"
+version = "0.2.0"
+source = { editable = "datapharma-python" }
 dependencies = [
     { name = "cnovatech-sdk-core" },
 ]

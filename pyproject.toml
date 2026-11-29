@@ -6,7 +6,7 @@
 # per member, because each package has to pass them on its own.
 
 [tool.uv.workspace]
-members = ["core", "datamarket-python"]
+members = ["core", "datamarket-python", "datapharma-python"]
 
 [dependency-groups]
 dev = [
@@ -24,7 +24,7 @@ dev = [
 [tool.ruff]
 line-length = 100
 target-version = "py310"
-src = ["core/src", "datamarket-python/src"]
+src = ["core/src", "datamarket-python/src", "datapharma-python/src"]
 
 [tool.ruff.format]
 docstring-code-format = true

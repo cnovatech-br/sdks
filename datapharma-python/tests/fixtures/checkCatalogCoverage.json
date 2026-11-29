@@ -1,0 +1,45 @@
+{
+  "summary": {
+    "checked_count": 2,
+    "covered_count": 1,
+    "missing_count": 1,
+    "invalid_count": 0,
+    "coverage_pct": 50.0
+  },
+  "data": [
+    {
+      "ean": "7891058000103",
+      "queried_as": "7891058000103",
+      "found": true,
+      "product_name": "ANALGESICO DORFLEX UNO 1G 20 COMPRIMIDOS",
+      "brand": "SANOFI",
+      "category": "DOR E FEBRE",
+      "department": "MEDICAMENTOS",
+      "store_count": 29,
+      "state_count": 10,
+      "min_price": 21.3,
+      "max_price": 31.04,
+      "median_price": 26.28
+    },
+    {
+      "ean": "0000000000000",
+      "queried_as": "0000000000000",
+      "found": false,
+      "product_name": null,
+      "brand": null,
+      "category": null,
+      "department": null,
+      "store_count": null,
+      "state_count": null,
+      "min_price": null,
+      "max_price": null,
+      "median_price": null
+    }
+  ],
+  "usage": {
+    "query_cost": 1,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

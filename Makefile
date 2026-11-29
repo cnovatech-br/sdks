@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-PACKAGES := core datamarket-python
+PACKAGES := core datamarket-python datapharma-python
 # Words that must not appear under core/src: the core knows no product.
 PRODUCT_TERMS := ean|eans|market|pharma|datamarket|assortment|competitor|retailer
 # Credentials for the targets that reach the real API live in .env (ignored by git).
@@ -7,7 +7,7 @@ ENV_FILE := $(if $(wildcard .env),--env-file $(abspath .env),)
 
 PYTHON_VERSIONS := 3.10 3.11 3.12 3.13 3.14 3.15
 
-.PHONY: help install lint format boundary typecheck test cov check matrix live capture build clean
+.PHONY: help install lint format boundary typecheck test cov check matrix live live-pharma capture capture-pharma build clean
 
 help:  ## List the targets
 	@grep -E '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-12s %s\n", $$1, $$2}'
@@ -54,15 +54,22 @@ matrix:  ## Offline test suite on every supported Python, each in its own enviro
 		done; \
 	done
 
-live:  ## Smoke test against the real API; free endpoints only
+live:  ## Smoke test against the real Data Market API; free endpoints only
 	cd datamarket-python && uv run $(ENV_FILE) pytest tests/test_live.py --live
 
-capture:  ## Call every endpoint once through the SDK and refresh the fixtures (about 31 units)
-	uv run $(ENV_FILE) python scripts/capture_fixtures.py
+live-pharma:  ## Smoke test against the real Data Pharma API; free endpoints only
+	cd datapharma-python && uv run $(ENV_FILE) pytest tests/test_live.py --live
+
+capture:  ## Call every Data Market endpoint once through the SDK and refresh the fixtures (about 31 units)
+	uv run $(ENV_FILE) python scripts/capture_fixtures.py datamarket
+
+capture-pharma:  ## The same for Data Pharma (about 31 units)
+	uv run $(ENV_FILE) python scripts/capture_fixtures.py datapharma
 
 build:  ## Build sdist and wheel of every package into dist/
 	uv build --package cnovatech-sdk-core
 	uv build --package cnovatech-datamarket
+	uv build --package cnovatech-datapharma
 
 clean:  ## Remove build output, tool caches and the matrix environments
 	rm -rf dist build .pytest_cache .mypy_cache .ruff_cache .coverage htmlcov .venv-*

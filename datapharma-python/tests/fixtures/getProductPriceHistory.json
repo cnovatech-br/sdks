@@ -1,0 +1,92 @@
+{
+  "ean": "7891058000103",
+  "granularity": "daily",
+  "period_days": 7,
+  "currency": "BRL",
+  "market_series": [
+    {
+      "date": "2026-11-23",
+      "median_price": 26.14,
+      "min_price": 21.99,
+      "max_price": 29.87,
+      "store_count": 16
+    },
+    {
+      "date": "2026-11-24",
+      "median_price": 26.98,
+      "min_price": 21.99,
+      "max_price": 31.04,
+      "store_count": 25
+    },
+    {
+      "date": "2026-11-25",
+      "median_price": 26.9,
+      "min_price": 21.99,
+      "max_price": 31.04,
+      "store_count": 27
+    },
+    {
+      "date": "2026-11-26",
+      "median_price": 26.9,
+      "min_price": 21.99,
+      "max_price": 31.04,
+      "store_count": 27
+    },
+    {
+      "date": "2026-11-27",
+      "median_price": 26.9,
+      "min_price": 21.99,
+      "max_price": 31.04,
+      "store_count": 27
+    }
+  ],
+  "store_count": 27,
+  "has_more": true,
+  "store_series": [
+    {
+      "store_id": "2c8af1ee-a2ae-4ea1-94b2-e0741b769c2d",
+      "store_name": "A Nossa Drogaria",
+      "city": "Duque de Caxias",
+      "state": "RJ",
+      "last_collected_at": "2026-11-23T01:28:37-03:00",
+      "points": [
+        {
+          "date": "2026-11-23",
+          "price": 26.99
+        }
+      ]
+    },
+    {
+      "store_id": "d46422fc-de51-43b8-9449-04c27bb40203",
+      "store_name": "Araujo",
+      "city": "Belo Horizonte",
+      "state": "MG",
+      "last_collected_at": "2026-11-24T22:33:36-03:00",
+      "points": [
+        {
+          "date": "2026-11-24",
+          "price": 21.99
+        }
+      ]
+    },
+    {
+      "store_id": "5e9509f6-ab13-48ed-a86c-ed5908c4cd7b",
+      "store_name": "Drogal",
+      "city": "Piracicaba",
+      "state": "SP",
+      "last_collected_at": "2026-11-23T02:09:37-03:00",
+      "points": [
+        {
+          "date": "2026-11-23",
+          "price": 22.39
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "query_cost": 1,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}

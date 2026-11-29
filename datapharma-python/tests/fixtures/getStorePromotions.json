@@ -1,0 +1,230 @@
+{
+  "store": {
+    "store_id": "2c8af1ee-a2ae-4ea1-94b2-e0741b769c2d",
+    "store_name": "A Nossa Drogaria",
+    "city": "Duque de Caxias",
+    "state": "RJ",
+    "channel": "e-commerce"
+  },
+  "period_days": 30,
+  "summary": {
+    "sold_product_count": 5829,
+    "promo_product_count": 4511,
+    "on_promotion_count": 4368,
+    "on_promotion_pct": 74.9,
+    "ended_promotion_count": 143,
+    "always_on_promotion_count": 4412,
+    "median_discount_pct": 11.1
+  },
+  "by_category": [
+    {
+      "category": "CABELO",
+      "product_count": 771,
+      "on_promotion_count": 506,
+      "on_promotion_pct": 65.6
+    },
+    {
+      "category": "VITAMINAS E SUPLEMENTOS",
+      "product_count": 410,
+      "on_promotion_count": 341,
+      "on_promotion_pct": 83.2
+    },
+    {
+      "category": "CARDIOLOGICOS",
+      "product_count": 238,
+      "on_promotion_count": 211,
+      "on_promotion_pct": 88.7
+    },
+    {
+      "category": "NEUROLOGICOS",
+      "product_count": 239,
+      "on_promotion_count": 196,
+      "on_promotion_pct": 82.0
+    },
+    {
+      "category": "ESTOMAGO FIGADO E INTESTINO",
+      "product_count": 200,
+      "on_promotion_count": 176,
+      "on_promotion_pct": 88.0
+    }
+  ],
+  "data": [
+    {
+      "ean": "7896004747620",
+      "product_name": "ARIPIPRAZOL 10MG GENERICO EMS 30 COMPRIMIDOS",
+      "brand": "EMS",
+      "category": "SISTEMA NERVOSO",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariasp.vteximg.com.br/arquivos/ids/1295621/892823---aripiprazol-10mg-generico-ems-30-comprimidos-1.jpg?v=638907935470430000",
+      "available": true,
+      "on_promotion": true,
+      "always_on_promotion": true,
+      "list_price": 341.53,
+      "price": 102.79,
+      "discount_pct": 69.9,
+      "min_discount_pct": 69.9,
+      "max_discount_pct": 69.9,
+      "median_discount_pct": 69.9,
+      "promo_day_count": 14,
+      "last_promo_date": "2026-11-23",
+      "periods": [
+        {
+          "start_date": "2026-11-10",
+          "end_date": "2026-11-23",
+          "list_price": 341.53,
+          "price": 102.79,
+          "discount_pct": 69.9
+        }
+      ],
+      "market": {
+        "store_count": 13,
+        "promo_store_count": 9,
+        "promo_store_pct": 69.2
+      }
+    },
+    {
+      "ean": "7895296448802",
+      "product_name": "OMEPRAZOL 40MG GENERICO NOVA QUIMICA 30 CAPSULAS",
+      "brand": "NOVA QUIMICA",
+      "category": "GENERICOS",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://drogariaspacheco.vteximg.com.br/arquivos/ids/767143/Generico-Tarja-Vermelha-Pacheco.jpg?v=638300379921000000",
+      "available": true,
+      "on_promotion": true,
+      "always_on_promotion": true,
+      "list_price": 134.77,
+      "price": 40.89,
+      "discount_pct": 69.7,
+      "min_discount_pct": 69.7,
+      "max_discount_pct": 69.7,
+      "median_discount_pct": 69.7,
+      "promo_day_count": 14,
+      "last_promo_date": "2026-11-23",
+      "periods": [
+        {
+          "start_date": "2026-11-10",
+          "end_date": "2026-11-23",
+          "list_price": 134.77,
+          "price": 40.89,
+          "discount_pct": 69.7
+        }
+      ],
+      "market": {
+        "store_count": 20,
+        "promo_store_count": 18,
+        "promo_store_pct": 90.0
+      }
+    },
+    {
+      "ean": "7896004726854",
+      "product_name": "TARTARATO DE BRIMONIDINA 2MG/ML 5ML SOLUCAO GENERICO EMS",
+      "brand": "TARTARATO DE BRIMONIDINA",
+      "category": "PARA OS OLHOS",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://paguemenos.vteximg.com.br/arquivos/ids/1117964/GENERICO TARJA VERMELHA 2.jpg?v=639026297635230000",
+      "available": true,
+      "on_promotion": true,
+      "always_on_promotion": true,
+      "list_price": 87.96,
+      "price": 26.79,
+      "discount_pct": 69.5,
+      "min_discount_pct": 69.5,
+      "max_discount_pct": 69.5,
+      "median_discount_pct": 69.5,
+      "promo_day_count": 14,
+      "last_promo_date": "2026-11-23",
+      "periods": [
+        {
+          "start_date": "2026-11-10",
+          "end_date": "2026-11-23",
+          "list_price": 87.96,
+          "price": 26.79,
+          "discount_pct": 69.5
+        }
+      ],
+      "market": {
+        "store_count": 14,
+        "promo_store_count": 12,
+        "promo_store_pct": 85.7
+      }
+    },
+    {
+      "ean": "7899095258747",
+      "product_name": "TRAVOPROSTA 0,04MG/ML SOLUCAO OFTALMICA 2,5ML GENERICO GEOLAB",
+      "brand": "TRAVOPROSTA",
+      "category": "PARA OS OLHOS",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://paguemenos.vteximg.com.br/arquivos/ids/1081462/GENERICO-TARJA-VERMELHA.jpg?v=639082235949430000",
+      "available": true,
+      "on_promotion": true,
+      "always_on_promotion": true,
+      "list_price": 134.56,
+      "price": 40.99,
+      "discount_pct": 69.5,
+      "min_discount_pct": 69.5,
+      "max_discount_pct": 69.5,
+      "median_discount_pct": 69.5,
+      "promo_day_count": 14,
+      "last_promo_date": "2026-11-23",
+      "periods": [
+        {
+          "start_date": "2026-11-10",
+          "end_date": "2026-11-23",
+          "list_price": 134.56,
+          "price": 40.99,
+          "discount_pct": 69.5
+        }
+      ],
+      "market": {
+        "store_count": 14,
+        "promo_store_count": 9,
+        "promo_store_pct": 64.3
+      }
+    },
+    {
+      "ean": "7896004746937",
+      "product_name": "EZETIMIBA 10MG COM 30 COMPRIMIDOS GENERICO EMS",
+      "brand": "EZETIMIBA",
+      "category": "COLESTEROL E TRIGLICERIDIOS",
+      "department": "MEDICAMENTOS",
+      "image_url": "https://paguemenos.vteximg.com.br/arquivos/ids/1084557/GENERICO TARJA VERMELHA.jpg?v=638963295595330000",
+      "available": true,
+      "on_promotion": true,
+      "always_on_promotion": false,
+      "list_price": 114.49,
+      "price": 34.99,
+      "discount_pct": 69.4,
+      "min_discount_pct": 69.4,
+      "max_discount_pct": 69.4,
+      "median_discount_pct": 69.4,
+      "promo_day_count": 1,
+      "last_promo_date": "2026-11-23",
+      "periods": [
+        {
+          "start_date": "2026-11-23",
+          "end_date": "2026-11-23",
+          "list_price": 114.49,
+          "price": 34.99,
+          "discount_pct": 69.4
+        }
+      ],
+      "market": {
+        "store_count": 23,
+        "promo_store_count": 21,
+        "promo_store_pct": 91.3
+      }
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 4368,
+    "pages": 874
+  },
+  "usage": {
+    "query_cost": 2,
+    "used": null,
+    "limit": null,
+    "remaining": null
+  }
+}
