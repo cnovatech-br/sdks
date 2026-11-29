@@ -29,7 +29,7 @@ jobs:
 
   # One job, and one deployment environment, per package: an index accepts a
   # pending trusted publisher for a single project name per environment. The
-  # core goes first, so the product package never exists without its dependency.
+  # core goes first, so a product package never exists without its dependency.
 
   publish-testpypi-core:
     name: Publish cnovatech-sdk-core to TestPyPI
@@ -75,12 +75,35 @@ jobs:
           packages-dir: datamarket/
           attestations: true
 
+  publish-testpypi-datapharma:
+    name: Publish cnovatech-datapharma to TestPyPI
+    needs: [check-version, publish-testpypi-core]
+    runs-on: ubuntu-latest
+    environment:
+      name: testpypi-datapharma
+      url: https://test.pypi.org/project/cnovatech-datapharma/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: distributions
+          path: dist/
+      - name: Keep the datapharma distributions only
+        run: mkdir datapharma && mv dist/cnovatech_datapharma-* datapharma/
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          repository-url: https://test.pypi.org/legacy/
+          packages-dir: datapharma/
+          attestations: true
+
   # Final versions only, after the same distributions reached TestPyPI, and
-  # once a reviewer of the `pypi-core` and `pypi` environments approves.
+  # once a reviewer of the `pypi-core`, `pypi` and `pypi-datapharma`
+  # environments approves.
 
   publish-pypi-core:
     name: Publish cnovatech-sdk-core to PyPI
-    needs: [check-version, publish-testpypi]
+    needs: [check-version, publish-testpypi, publish-testpypi-datapharma]
     if: needs.check-version.outputs.final == 'true'
     runs-on: ubuntu-latest
     environment:
@@ -120,4 +143,26 @@ jobs:
       - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
         with:
           packages-dir: datamarket/
+          attestations: true
+
+  publish-pypi-datapharma:
+    name: Publish cnovatech-datapharma to PyPI
+    needs: [check-version, publish-pypi-core]
+    if: needs.check-version.outputs.final == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi-datapharma
+      url: https://pypi.org/project/cnovatech-datapharma/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: distributions
+          path: dist/
+      - name: Keep the datapharma distributions only
+        run: mkdir datapharma && mv dist/cnovatech_datapharma-* datapharma/
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          packages-dir: datapharma/
           attestations: true
