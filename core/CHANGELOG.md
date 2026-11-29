@@ -6,6 +6,11 @@ project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-11-29
+
+No changes to the core. Released together with `cnovatech-datamarket` and
+`cnovatech-datapharma` 0.3.0, which share its version.
+
 ## [0.2.0] - 2026-11-25
 
 No changes to the core. Released together with `cnovatech-datamarket` 0.2.0,
