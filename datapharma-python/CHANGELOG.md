@@ -6,10 +6,11 @@ project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
-First version of the package. It carries the version number shared by every
-Cnovatech SDK, so its first release takes the number of the workspace release
-it ships in, and it offers the same surface as `cnovatech-datamarket` of that
-number, over the Data Pharma API.
+## [0.3.0] - 2026-11-29
+
+First release of the package. It carries the version number shared by every
+Cnovatech SDK and offers the same surface as `cnovatech-datamarket` 0.3.0,
+over the Data Pharma API.
 
 ### Added
 

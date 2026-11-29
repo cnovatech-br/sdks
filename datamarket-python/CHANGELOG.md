@@ -6,6 +6,12 @@ project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-11-29
+
+No changes to the SDK. Released together with `cnovatech-datapharma` 0.3.0,
+the first release of the Data Pharma SDK, which shares its version. Requires
+`cnovatech-sdk-core` >=0.3.0,<0.4.
+
 ## [0.2.0] - 2026-11-25
 
 Follows the trend endpoints of the API, live since 2026-11-25. Every fixture

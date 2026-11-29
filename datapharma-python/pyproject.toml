@@ -1,6 +1,6 @@
 [project]
 name = "cnovatech-datapharma"
-version = "0.2.0"
+version = "0.3.0"
 description = "Official Python SDK for the Cnovatech Data Pharma API: price, availability and assortment intelligence for the online channel of Brazilian pharmacies."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -30,7 +30,7 @@ classifiers = [
 # The core and this package are released together; the pin follows the core's
 # minor series and moves with every release.
 dependencies = [
-    "cnovatech-sdk-core>=0.2.0,<0.3",
+    "cnovatech-sdk-core>=0.3.0,<0.4",
 ]
 
 [project.optional-dependencies]
